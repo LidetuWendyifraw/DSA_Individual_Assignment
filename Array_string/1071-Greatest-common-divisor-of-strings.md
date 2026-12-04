@@ -34,6 +34,10 @@ and str1[:n]  will return "AB" which obviously is the gcf string of both.
 
 both time and space  complexity will be 0(n+m) and all this is mostly because of the concatenation of the strings and the immutable nature of strings.
 
-6, mistakes
+6, edge cases
+
+two string which are the same and both strings being empty
+
+7, mistakes
 
 in my first solution, I forgot to check the reverse combination condition first which made my program complicated and made me not to cut the problem earlier.
