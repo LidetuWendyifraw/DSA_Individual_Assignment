@@ -1,4 +1,4 @@
-334. increasing triplet sequence easy: Array (String)
+334. increasing triplet sequence medium: Array (String)
 
 class Solution:
 def increasingTriplet(self, nums: list[int]) -> bool:
