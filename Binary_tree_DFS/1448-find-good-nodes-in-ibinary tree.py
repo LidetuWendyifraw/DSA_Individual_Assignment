@@ -1,12 +1,15 @@
 class Solution:
-    def lowestCommonAncestor(self, root: 'TreeNode', p: 'TreeNode', q: 'TreeNode') -> 'TreeNode':
-        if not root or root == p or root == q:
-            return root
+    def goodNodes(self, root: TreeNode) -> int:
+        def dfs(node, max_val):
+            if not node:
+                return 0
 
-        left = self.lowestCommonAncestor(root.left, p, q)
-        right = self.lowestCommonAncestor(root.right, p, q)
+            count = 1 if node.val >= max_val else 0
+            max_val = max(max_val, node.val)
 
-        if left and right:
-            return root
+            count += dfs(node.left, max_val)
+            count += dfs(node.right, max_val)
 
-        return left or right
+            return count
+
+        return dfs(root, float('-inf'))
